@@ -1,0 +1,20 @@
+[project]
+name = "devito-fno-benchmarks"
+version = "0.1.0"
+description = "A collection of code and scripts to compare the performance of Devito GPU codes to Neural Operators"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bokeh>=3.7.2",
+    "devito>=4.8.15",
+    "holoviews>=1.20.2",
+    "ipykernel>=6.29.5",
+    "jupyter-bokeh>=4.0.5",
+    "matplotlib>=3.10.1",
+    "neuraloperator==1.0.2",
+    "pandas>=2.2.3",
+    "seaborn>=0.13.2",
+    "torch>=2.7.0",
+    "torch-harmonics>=0.7.3",
+    "wandb>=0.19.10",
+]
